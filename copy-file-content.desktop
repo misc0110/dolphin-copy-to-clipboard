@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Service
+X-KDE-ServiceTypes=KonqPopupMenu/Plugin
+MimeType=application/octet-stream
+Actions=CopyFileContent
+
+[Desktop Action CopyFileContent]
+Name=Copy file content to clipboard
+Icon=edit-copy
+Exec=sh -c 'cat "$1" | wl-copy 2>/dev/null || cat "$1" | xclip -selection clipboard' _ "%f"
